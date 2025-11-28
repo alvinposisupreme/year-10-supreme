@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "title": "Mathematics - Quadratic Equations",
+    "subject": "math",
+    "description": "Complete exercises 1-25 from Chapter 8 on quadratic equations. Show all working and graphs where required.",
+    "dueDate": "2025-10-25",
+    "optional": false,
+    "needsHelp": true,
+    "volunteers": ["Tunde", "Bola", "Chinwe"],
+    "votes": {
+      "Tunde": 3,
+      "Bola": 8,
+      "Chinwe": 5
+    }
+  },
+  {
+    "id": 2,
+    "title": "Biology Lab Report - Photosynthesis",
+    "subject": "science",
+    "description": "Write a detailed lab report on the photosynthesis experiment conducted last week. Include method, results, and conclusion.",
+    "dueDate": "2025-10-24",
+    "optional": false,
+    "needsHelp": true,
+    "volunteers": ["Ada", "Emeka", "Ngozi"],
+    "votes": {
+      "Ada": 12,
+      "Emeka": 4,
+      "Ngozi": 7
+    }
+  },
+  {
+    "id": 3,
+    "title": "English Literature Essay - Character Analysis",
+    "subject": "english",
+    "description": "Analyze the main character's development in our current novel. 1500-2000 words, include quotes and references.",
+    "dueDate": "2025-10-28",
+    "optional": false,
+    "needsHelp": false,
+    "volunteers": [],
+    "votes": {}
+  },
+  {
+    "id": 4,
+    "title": "Further Mathematics - Calculus Problems",
+    "subject": "math",
+    "description": "Advanced calculus problem set from pages 145-150. Integration and differentiation practice.",
+    "dueDate": "2025-10-23",
+    "optional": true,
+    "needsHelp": true,
+    "volunteers": ["Segun", "Yemi"],
+    "votes": {
+      "Segun": 9,
+      "Yemi": 2
+    }
+  },
+  {
+    "id": 5,
+    "title": "Chemistry - Periodic Table Assignment",
+    "subject": "science",
+    "description": "Complete the periodic table worksheet and answer questions on chemical properties and trends.",
+    "dueDate": "2025-10-26",
+    "optional": false,
+    "needsHelp": true,
+    "volunteers": ["Kunle", "Efe", "Tola"],
+    "votes": {
+      "Kunle": 1,
+      "Efe": 0,
+      "Tola": 3
+    }
+  },
+  {
+    "id": 6,
+    "title": "Economics - Market Structures Essay",
+    "subject": "economics",
+    "description": "Compare and contrast perfect competition and monopoly market structures. 2000 words with real-world examples.",
+    "dueDate": "2025-10-30",
+    "optional": false,
+    "needsHelp": false,
+    "volunteers": [],
+    "votes": {}
+  },
+  {
+    "id": 7,
+    "title": "Physics - Motion Calculations",
+    "subject": "science",
+    "description": "Solve all problems in the motion worksheet. Show formulas, substitutions, and final answers with units.",
+    "dueDate": "2025-11-01",
+    "optional": false,
+    "needsHelp": true,
+    "volunteers": ["Chidi", "Amaka"],
+    "votes": {
+      "Chidi": 6,
+      "Amaka": 11
+    }
+  }
+]

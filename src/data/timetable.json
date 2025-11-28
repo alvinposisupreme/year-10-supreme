@@ -1,0 +1,235 @@
+{
+  "10A": {
+    "Monday": [
+      {
+        "period": 3,
+        "subject": "ICT",
+        "type": "core"
+      },
+      {
+        "period": 4,
+        "subject": "Math",
+        "type": "core"
+      },
+      {
+        "periods": [5, 6],
+        "subject": "Chemistry",
+        "type": "core"
+      },
+      {
+        "period": 9,
+        "subject": "Stem",
+        "type": "stem"
+      }
+    ],
+    "Tuesday": [],
+    "Wednesday": [],
+    "Thursday": [],
+    "Friday": []
+  },
+  "10B": {
+    "Monday": [
+      {
+        "periods": [1, 2],
+        "subject": "Economics",
+        "type": "core"
+      },
+      {
+        "periods": [3, 4],
+        "subject": "English",
+        "type": "core"
+      },
+      {
+        "periods": [7, 8],
+        "subject": "Chemistry",
+        "type": "core"
+      },
+      {
+        "period": 9,
+        "subject": "English Composition",
+        "type": "core"
+      }
+    ],
+    "Tuesday": [
+      {
+        "period": 4,
+        "subject": "ICT",
+        "type": "core"
+      },
+      {
+        "periods": [5, 6],
+        "subject": "Math",
+        "type": "core"
+      },
+      {
+        "periods": [7, 8],
+        "subject": "Biology",
+        "type": "core"
+      },
+      {
+        "period": 9,
+        "subject": "Civics",
+        "type": "core"
+      },
+      {
+        "period": 10,
+        "subject": "English Comprehension",
+        "type": "core"
+      }
+    ],
+    "Wednesday": [
+      {
+        "periods": [1, 2],
+        "subject": "Physics",
+        "type": "core"
+      },
+      {
+        "periods": [3, 4],
+        "subject": "Math",
+        "type": "core"
+      },
+      {
+        "periods": [7, 8],
+        "subject": "Chemistry",
+        "type": "core"
+      },
+      {
+        "period": 9,
+        "subject": "Civics",
+        "type": "core"
+      }
+    ],
+    "Thursday": [
+      {
+        "period": 5,
+        "subject": "ICT",
+        "type": "core"
+      },
+      {
+        "period": 6,
+        "subject": "Stem",
+        "type": "stem"
+      }
+    ],
+    "Friday": [
+      {
+        "period": 1,
+        "subject": "Math",
+        "type": "core"
+      }
+    ]
+  },
+  "shared": {
+    "Monday": [
+      {
+        "periods": [1, 2],
+        "subjects": ["Geography", "Literature"],
+        "classes": ["10A", "10C"],
+        "type": "elective"
+      },
+      {
+        "periods": [5, 6],
+        "subjects": ["Geography", "Literature"],
+        "classes": ["10B", "10D"],
+        "type": "elective"
+      },
+      {
+        "periods": [7, 8],
+        "subjects": ["Further Mathematics", "Foundation Mathematics"],
+        "classes": ["10A", "10C"],
+        "type": "math"
+      },
+      {
+        "period": 10,
+        "subjects": ["French", "Yoruba", "Igbo"],
+        "classes": ["10A", "10B", "10C", "10D"],
+        "type": "elective"
+      }
+    ],
+    "Tuesday": [
+      {
+        "period": 3,
+        "subjects": ["Geography", "Literature"],
+        "classes": ["10B", "10D"],
+        "type": "elective"
+      },
+      {
+        "periods": [1, 2],
+        "subjects": ["Further Mathematics", "Foundation Mathematics"],
+        "classes": ["10B", "10D"],
+        "type": "math"
+      },
+      {
+        "period": 9,
+        "subjects": ["Geography", "Literature"],
+        "classes": ["10A", "10C"],
+        "type": "elective"
+      }
+    ],
+    "Wednesday": [
+      {
+        "periods": [5, 6],
+        "subject": "Club",
+        "classes": ["10A", "10B", "10C", "10D"],
+        "type": "free"
+      },
+      {
+        "period": 10,
+        "subject": "Vocational",
+        "classes": ["10A", "10B", "10C", "10D"],
+        "type": "vocational"
+      }
+    ],
+    "Thursday": [
+      {
+        "periods": [1, 2],
+        "subjects": ["Further Mathematics", "Foundation Mathematics"],
+        "classes": ["10B", "10D"],
+        "type": "math"
+      },
+      {
+        "periods": [9, 10],
+        "subject": "Sports",
+        "classes": ["10A", "10B", "10C", "10D"],
+        "type": "free"
+      },
+      {
+        "periods": [3, 4],
+        "subject": "Vocational",
+        "classes": ["10A", "10B", "10C", "10D"],
+        "type": "vocational"
+      },
+      {
+        "periods": [7, 8],
+        "subject": "Trade",
+        "classes": ["10A", "10B", "10C", "10D"],
+        "type": "trade"
+      }
+    ],
+    "Friday": [
+      {
+        "periods": [5, 6],
+        "subject": "Practice",
+        "classes": ["10A", "10B", "10C", "10D"],
+        "type": "free"
+      }
+    ]
+  },
+  "global": [
+    {
+      "period": "assembly",
+      "subject": "Assembly",
+      "type": "assembly"
+    },
+    {
+      "period": "break1",
+      "subject": "Tuckshop",
+      "type": "free"
+    },
+    {
+      "period": "lunch",
+      "subject": "Lunch",
+      "type": "free"
+    }
+  ]
+}
